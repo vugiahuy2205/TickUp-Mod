@@ -10,7 +10,7 @@ import net.minecraft.network.chat.Component;
 
 public class TickMod implements ClientModInitializer {
 	/** Day/night speed: 3x means vanilla's 1 tick plus 2 extra each tick */
-	private static final int EXTRA = 2;
+	private static final int EXTRA = 4;
 	private volatile boolean fast = false;
 
 	@Override
