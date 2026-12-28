@@ -15,7 +15,7 @@ public class TickMod implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
-		KeyMapping up = KeyMappingHelper.registerKeyMapping(new KeyMapping("Day/night 3x speed",
+		KeyMapping up = KeyMappingHelper.registerKeyMapping(new KeyMapping("Day/night 5x speed",
 				InputConstants.Type.KEYBOARD, InputConstants.KEY_UP, KeyMapping.Category.MISC));
 		KeyMapping down = KeyMappingHelper.registerKeyMapping(new KeyMapping("Day/night normal speed",
 				InputConstants.Type.KEYBOARD, InputConstants.KEY_DOWN, KeyMapping.Category.MISC));
