@@ -35,10 +35,10 @@ public class TickMod implements ClientModInitializer {
 	private void set(net.minecraft.client.Minecraft client, boolean on) {
 		if (client.player == null) return;
 		if (client.getSingleplayerServer() == null) {
-			client.player.displayClientMessage(Component.literal("Day/night speed only works in singleplayer"), true);
+			client.player.sendOverlayMessage(Component.literal("Day/night speed only works in singleplayer"));
 			return;
 		}
 		fast = on;
-		client.player.displayClientMessage(Component.literal("Day/night cycle: " + (on ? "3x" : "normal")), true);
+		client.player.sendOverlayMessage(Component.literal("Day/night cycle: " + (on ? "3x" : "normal")));
 	}
 }
