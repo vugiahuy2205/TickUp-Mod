@@ -1,3 +1,0 @@
-{ "schemaVersion": 1, "id": "tickspeed", "version": "1.0.0", "name": "Day Night Speed Key", "environment": "client",
-  "entrypoints": { "client": ["ts.TickMod"] },
-  "depends": { "minecraft": "26.4.1", "fabric-api": "*" } }
